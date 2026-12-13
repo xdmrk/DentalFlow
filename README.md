@@ -52,6 +52,3 @@ La cadena de conexión se encuentra en `appsettings.json`, bajo `ConnectionStrin
 "ConnectionStrings": {
   "DentalFlowDb": "Data Source=DentalFlow.db"
 }
-
-## Alcance y limitaciones
-Esta versión implementa la lógica principal de los cinco módulos y persistencia local en SQL Server LocalDB. No incluye autenticación, roles, despliegue en producción, notificaciones por correo, carga de imágenes ni portal externo para odontólogos. La base se crea con `EnsureCreated`; para evolución de esquemas en versiones posteriores se recomienda incorporar migraciones de EF Core.
